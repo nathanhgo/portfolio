@@ -27,3 +27,10 @@ Auditoria de SEO/CRO/copy aplicada (relatório em `~/Documentos/CodeInProgress/a
 - FAQ novo (prazo e "já tenho Instagram"); JSON-LD com telefone, `Service` e `areaServed`
 - Fontes servidas do próprio site (Google Fonts removido); `width`/`height` em todas as imagens dos carrosséis
 - Corrigido no teste: o H1 não trocava de idioma (faltava `data-i18n`) e era longo demais
+
+## 2026-12-02: oferta reduzida a criação e manutenção de sites
+
+- Público passou a ser pequenos negócios de qualquer cidade do Brasil (antes: Jacareí)
+- Saíram da oferta automação, sistemas sob medida, perfil no Google e redes sociais
+- Demonstrações antigas retiradas; a seção agora explica as etapas do serviço
+- Preço fica fora do site até ser confirmado
